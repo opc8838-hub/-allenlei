@@ -1,4 +1,4 @@
-:HL["/_next/static/css/63f0f7ad1b00f1ca.css","style"]
+:HL["/_next/static/css/ee5325e5052a8ce9.css","style"]
 :HL["/covers/teach_trae.png","image"]
 :HL["/covers/teach_zhujiang.png","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"work","param":null,"prefetchHints":4192,"slots":{"children":{"name":"id","param":{"type":"d","key":"trae","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"3mHP2FxY84lIaMCG9_z1C"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"work","param":null,"prefetchHints":4192,"slots":{"children":{"name":"id","param":{"type":"d","key":"trae","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"D_2X-ZNtkcqjtNV6QiGbj"}
